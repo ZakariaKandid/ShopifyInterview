@@ -15,3 +15,10 @@
 
 
 
+
+## Run
+
+```
+python3 bank.py          # interactive menu
+python3 -m unittest -v   # tests
+```
